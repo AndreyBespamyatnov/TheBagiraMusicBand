@@ -6,7 +6,6 @@ Static rebuild of [bagiraofficial.ru](https://bagiraofficial.ru/). No CMS, no br
 
 ```bash
 npm install
-npm run assets          # optional: re-download live logo/photos/covers
 npm run dev
 npm run build           # → dist/
 npm run preview         # serves dist/ on http://127.0.0.1:4321

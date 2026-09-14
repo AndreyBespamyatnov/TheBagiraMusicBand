@@ -97,7 +97,7 @@ describe('BAGIRA official site', () => {
     cy.contains('About').should('exist');
     cy.contains('Metelitsa').should('exist');
     cy.contains('Alla Bulgakova').should('exist');
-    cy.contains('Chaos and Darkness').should('exist');
+    cy.contains('From Russia with Groove').should('exist');
     cy.get('.tour-empty').should('contain', 'No announced dates');
     cy.checkPageA11y();
   });
