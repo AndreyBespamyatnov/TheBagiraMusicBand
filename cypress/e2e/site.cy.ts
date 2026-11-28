@@ -25,8 +25,9 @@ describe('BAGIRA official site', () => {
     cy.contains('Алла Булгакова').should('exist');
     cy.get('a[href="mailto:bagira-metal@mail.ru"]').should('be.visible');
     cy.get('a[href="tel:+79047638356"]').should('be.visible');
-    cy.get('a[href="https://band.link/bagiralive/"]').should('exist');
-    cy.get('.tour-empty').should('contain', 'открытых дат нет');
+    cy.get('a[href="https://band.link/bratnabrata"]').should('exist');
+    cy.get('.tour-empty').should('not.exist');
+    cy.get('#tour .btn').should('contain', 'Билеты и афиша');
     cy.get('iframe').should('not.exist');
     cy.get('[data-video]').first().click();
     cy.get('.video-facade iframe')
@@ -98,7 +99,8 @@ describe('BAGIRA official site', () => {
     cy.contains('Metelitsa').should('exist');
     cy.contains('Alla Bulgakova').should('exist');
     cy.contains('From Russia with Groove').should('exist');
-    cy.get('.tour-empty').should('contain', 'No announced dates');
+    cy.get('.tour-empty').should('not.exist');
+    cy.get('#tour .btn').should('contain', 'Tickets and dates');
     cy.checkPageA11y();
   });
 

@@ -72,9 +72,8 @@
   "tour": {
     "kicker": "Концерты",
     "title": "Ближайшие даты",
-    "empty": "Сейчас открытых дат нет — летние концерты 2026 уже сыграны. Следите за афишей на BandLink или напишите по букингу.",
     "tickets": "Билеты и афиша",
-    "ticketsHref": "https://band.link/bagiralive/",
+    "ticketsHref": "https://band.link/bratnabrata",
     "date": "Дата",
     "city": "Город",
     "venue": "Площадка"

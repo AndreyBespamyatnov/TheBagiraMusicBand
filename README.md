@@ -27,10 +27,10 @@ Upload the contents of `dist/` over the current site. Old `index.html` and `disc
 Add an object to `src/data/tour.json`:
 
 ```json
-[{ "date": "2026-12-01", "city": { "ru": "Казань", "en": "Kazan" }, "venue": { "ru": "Клуб", "en": "Club" }, "href": "https://band.link/bagiralive/" }]
+[{ "date": "2026-12-01", "city": { "ru": "Казань", "en": "Kazan" }, "venue": { "ru": "Клуб", "en": "Club" }, "href": "https://band.link/bratnabrata" }]
 ```
 
-An empty array shows the bilingual empty state plus the BandLink tickets button.
+Rows with `"example": true` stay hidden. With no published dates, the section shows the title and the BandLink tickets button only.
 
 ## Stack
 

@@ -56,9 +56,8 @@
   "tour": {
     "kicker": "Tour",
     "title": "Upcoming dates",
-    "empty": "No announced dates right now — the summer 2026 shows have already been played. Watch the BandLink poster or write to booking.",
     "tickets": "Tickets and dates",
-    "ticketsHref": "https://band.link/bagiralive/",
+    "ticketsHref": "https://band.link/bratnabrata",
     "date": "Date",
     "city": "City",
     "venue": "Venue"

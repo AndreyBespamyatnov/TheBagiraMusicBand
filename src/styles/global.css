@@ -643,11 +643,6 @@
     text-transform: uppercase;
   }
 
-  .tour-empty {
-    max-width: 38rem;
-    color: var(--steel);
-  }
-
   .dates {
     display: grid;
     gap: 0.75rem;

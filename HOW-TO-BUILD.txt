@@ -1,0 +1,41 @@
+BAGIRA official site - source pack
+=================================
+Packed: 2026-11-29
+Contains the Astro/TypeScript sources only. No dist/, no node_modules/.
+
+Changes in this pack
+--------------------
+1. Tour empty copy removed — section keeps title + BandLink button.
+2. Favicon replaced with letter "B" (ava.jpg → favicon / apple-touch / icon-512).
+3. Tour tickets / BandLink CTA → https://band.link/bratnabrata
+4. Brother single listen URL → https://band.link/bratnabrata
+
+HOW TO BUILD
+------------
+1. Unzip this archive.
+2. In the unzipped folder, if PowerShell blocks npm:
+     npm.cmd install
+   otherwise:
+     npm install
+3. Preview:
+     npm.cmd run dev
+   or build a static site:
+     npm.cmd run build
+   then:
+     npm.cmd run preview
+
+Add a release: put src/assets/covers/{slug}.jpg and a row in src/data/releases.json
+whose cover field matches the filename stem. Do not edit src/assets/covers.ts.
+
+Edit copy and dates in:
+  src/data/releases.json
+  src/data/tour.json
+  src/data/videos.json
+  src/i18n/ru.json
+  src/i18n/en.json
+
+Tour rows with "example": true stay hidden. Delete that flag to publish a date.
+
+Hero, about photo, and logo are local files in src/assets/. Do not fetch them from the live site.
+
+Need Node.js 22 or newer.

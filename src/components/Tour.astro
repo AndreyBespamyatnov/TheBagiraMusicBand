@@ -24,9 +24,7 @@ const shows = (dates as Show[]).filter((show) => !show.example);
     <p class="kicker">{t.tour.kicker}</p>
     <h2 class="section-title">{t.tour.title}</h2>
     {
-      shows.length === 0 ? (
-        <p class="tour-empty">{t.tour.empty}</p>
-      ) : (
+      shows.length > 0 && (
         <ol class="dates">
           {shows.map((show) => (
             <li class="date-row">
