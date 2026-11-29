@@ -7,7 +7,7 @@ Changes in this pack
 --------------------
 1. Tour empty copy removed — section keeps title + BandLink button.
 2. Favicon replaced with letter "B" (ava.jpg → favicon / apple-touch / icon-512).
-3. Tour tickets / BandLink CTA → https://band.link/bratnabrata
+3. Tour tickets / BandLink CTA → https://band.link/bagiralive
 4. Brother single listen URL → https://band.link/bratnabrata
 
 HOW TO BUILD
